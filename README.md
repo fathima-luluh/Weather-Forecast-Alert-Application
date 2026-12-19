@@ -153,6 +153,17 @@ The Streamlit dashboard provides:
 - Weather risk alerts.
 - Forecast summary.
 
+### Application Screenshots
+
+#### Streamlit Weather Dashboard
+
+![Weather Dashboard](images/dashboard.png)
+
+#### Weather Forecast Visualization
+
+![Weather Forecast](images/weather_forecast.png)
+
+
 ## 🔌 API Endpoints
 
 | Endpoint | Description |
