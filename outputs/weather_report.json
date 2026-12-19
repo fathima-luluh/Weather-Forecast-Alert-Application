@@ -1,0 +1,26 @@
+{
+    "location": {
+        "name": "Kannur",
+        "country": "India",
+        "latitude": 11.86752,
+        "longitude": 75.35763,
+        "timezone": "Asia/Kolkata"
+    },
+    "current_weather": {
+        "time": "2026-12-19T11:15",
+        "interval": 900,
+        "temperature_2m": 32.1,
+        "relative_humidity_2m": 37,
+        "apparent_temperature": 33.2,
+        "precipitation": 0.0,
+        "wind_speed_10m": 12.6
+    },
+    "alerts": [
+        {
+            "type": "NORMAL",
+            "message": "No configured weather alerts detected.",
+            "severity": "INFO"
+        }
+    ],
+    "generated_at": "2026-12-19T11:26:55.638085"
+}
